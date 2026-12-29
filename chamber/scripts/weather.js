@@ -1,5 +1,5 @@
 // OpenWeatherMap API details
-const apiKey = '44ae607418dabba6d4ab9a291f2a6ce0';
+const apiKey = 'YOUR_API_KEY';
 const lat = '6.45';
 const lon = '3.43';
 const weatherUrl = `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=imperial&appid=${apiKey}`;
