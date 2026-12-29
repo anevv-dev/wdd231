@@ -4,7 +4,7 @@ const weatherIcon = document.querySelector('#weather-icon');
 const captionDesc = document.querySelector('figcaption');
 // const myTown = document.querySelector(#town);
 
-const apiKey = '44ae607418dabba6d4ab9a291f2a6ce0'
+const apiKey = 'YOUR_API_KEY';
 const trierLat = "49.75"
 const trierLong = "6.64"
 
