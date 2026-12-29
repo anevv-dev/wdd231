@@ -1,4 +1,4 @@
-WDD231 - BYU IDAHO: Web Frontend Development I
+# WDD231 - BYU IDAHO: Web Frontend Development I
 
 My coursework for WDD 231 at BYU-Idaho, built with HTML, CSS and JavaScript.
 
